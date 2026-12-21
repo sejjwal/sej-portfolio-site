@@ -1,23 +1,96 @@
-# SEJJWAL.exe — GRC & Cybersecurity Portfolio
+# SEJJWAL YADAV | Portfolio
 
-Next.js (App Router) + three.js. Kali-inspired, responsive, static-exportable.
+<p align="center">
+  **Entry-Level Cybersecurity Analyst**
+  <br />
+  Security Operations · Vulnerability Assessment · GRC
+</p>
 
-## What's inside
-- **/cyber-lab** — SOC monitoring lab (JS port of the Python log analyzer), GRC risk register + 5×5 matrix, network attack/defence simulator, downloadable reports
-- **/projects/[slug]** — case studies: problem, architecture, methodology, tools, screenshots, findings, limitations, repo
-- 3D attack globe (drag to rotate), interactive terminal (Tab completion, history, `analyze`, `risk`, `hack`, `cd`), skills dashboard with project evidence
-- Loader, optional terminal sound, back-to-top, mobile nav, terminal-style 404, ATS resume at `/resume.pdf`
+<p align="center">
+  <a href="https://sej-portfolio-site.vercel.app/">Live Portfolio</a> ·
+  <a href="https://github.com/sejjwal">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/sejjwal-yadav-1230v/">LinkedIn</a>
+</p>
 
-## Run
-```bash
-npm install
-npm run dev     # http://localhost:3000
-npm run build
-```
+---
 
-## Edit content
-- `src/data/portfolio.js` — profile, skills, certifications, roadmap, dev projects
-- `src/data/caseStudies.js` — case-study pages
-- `src/lib/risks.js` — sample risk register
-- Replace placeholder repo links (MagicID, Password Tool) with their exact repo URLs.
-- Only publish findings you actually have: planned projects stay marked "Planned" until done.
+## About
+
+Welcome to my personal cybersecurity portfolio.
+
+I'm an Information Technology graduate interested in cybersecurity, security operations, vulnerability assessment and governance, risk and compliance (GRC).
+
+This portfolio brings together my technical projects, practical security work, skills and learning journey.
+
+## Portfolio Highlights
+
+- **About:** Background, education and professional interests.
+- **Skills:** Programming languages, cybersecurity tools and security concepts.
+- **Projects:** Practical cybersecurity and software development projects.
+- **Cyber Lab:** Interactive cybersecurity demonstrations and simulations.
+- **Certifications:** Professional training and completed certifications.
+- **Contact:** Ways to connect with me professionally.
+
+## Featured Projects
+
+### Security Log Analyzer — Mini SIEM
+
+A Python-based tool for analysing SSH authentication logs, identifying suspicious login activity and generating severity-based alerts.
+
+**Technologies:** Python, Pandas, Regex, Streamlit
+
+- Detects repeated failed login attempts.
+- Identifies suspicious successful logins.
+- Generates severity-based alerts.
+- Generates CSV and JSON reports.
+- Includes an interactive Streamlit dashboard.
+
+**Links:** [GitHub Repository](https://github.com/sejjwal/security-log-analyzer) · [Live Demo](https://security-log-analyzer-5t5tweulcuwiznxrtewmua.streamlit.app/)
+
+### MagicID
+
+A Rust-based command-line utility for identifying file types using file signatures.
+
+**Technologies:** Rust
+
+- Identifies file types using magic-byte signatures.
+- Detects file extension mismatches.
+- Supports recursive scanning.
+- Provides JSON output.
+
+**Link:** [GitHub Repository](https://github.com/sejjwal/MagicID)
+
+### RISKOPS — GRC & Risk Management Platform
+
+A cybersecurity GRC and risk management project.
+
+**Live Demo:** [Launch RISKOPS](https://riskops-h9kqwsezkdihd4hcaek8ee.streamlit.app/)
+
+## Tech Stack & Tools
+
+**Programming:** Python, Rust, C++, Java, JavaScript, SQL
+
+**Cybersecurity Tools:** Kali Linux, Nmap, Wireshark, Burp Suite, Nessus, OpenVAS, Autopsy, FTK Imager
+
+**Web Development:** HTML, CSS, JavaScript, React, Next.js
+
+**Security Interests:** Security Operations, Log Analysis, Vulnerability Assessment, Network Reconnaissance, Digital Forensics and GRC.
+
+## Certifications
+
+- Google Cybersecurity Professional Certificate — Google / Coursera
+- Cybersecurity Attack and Defense Fundamentals — EC-Council / Coursera
+- NoSQL, Big Data, and Spark Foundations — IBM Skills Network
+- Java FullStack Developer — Board Infinity
+
+## Connect
+
+- **GitHub:** [github.com/sejjwal](https://github.com/sejjwal)
+- **LinkedIn:** [linkedin.com/in/sejjwal-yadav-1230v](https://www.linkedin.com/in/sejjwal-yadav-1230v/)
+- **Email:** [Sejjwalatri18@gmail.com](mailto:Sejjwalatri18@gmail.com)
+
+---
+
+<p align="center">
+  <i>Learning, building and exploring the world of cybersecurity.</i>
+</p>
