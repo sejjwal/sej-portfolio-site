@@ -1,5 +1,21 @@
 /* ===== 3D hero, lab, and case studies ===== */
 .logo-svg{display:block}
+.intro-loader{position:fixed;inset:0;z-index:100;display:grid;place-items:center;overflow:hidden;background-color:#020303;background-image:radial-gradient(ellipse at 50% 40%,rgba(0,110,170,.11),transparent 68%);color:#d9e8ed;opacity:1;visibility:visible;transition:opacity .34s ease,visibility .34s ease}
+.intro-loader::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(0,174,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(0,174,255,.045) 1px,transparent 1px);background-size:42px 42px;mask-image:radial-gradient(ellipse at center,#000 5%,transparent 75%);pointer-events:none}
+.intro-loader.leaving{opacity:0;visibility:hidden;pointer-events:none}
+.intro-content{position:relative;z-index:1;width:min(88vw,520px);display:grid;justify-items:center;gap:10px}
+.intro-dragon-stage{position:relative;width:min(72vw,450px);height:min(38vh,320px);display:grid;place-items:center}
+.intro-dragon{display:block;width:min(100%,400px);height:auto;max-height:100%;filter:drop-shadow(0 0 10px rgba(0,180,255,.14));overflow:visible}
+.intro-terminal{width:min(100%,420px);min-height:64px;display:grid;align-content:center;gap:3px;color:#a4c2ce;font:10px/1.55 var(--mono);letter-spacing:.015em}
+.intro-terminal span:nth-child(2){color:#7ecce0}
+.intro-terminal span:last-child{color:var(--green)}
+.intro-progress-row{width:min(100%,420px);display:flex;align-items:center;justify-content:space-between;color:#9ab8c3;font:10px var(--mono);letter-spacing:.12em}
+.intro-percent{color:#a8f57b}
+.intro-progress-track{width:min(100%,420px);height:3px;overflow:hidden;background:#13212a}
+.intro-progress-fill{display:block;height:100%;background:linear-gradient(90deg,#1687ff,#00c9ff 72%,#54ec9b);box-shadow:0 0 8px rgba(0,193,255,.52);transition:width .08s linear}
+.intro-scanline{position:absolute;z-index:2;top:-8%;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(0,205,255,.62),transparent);box-shadow:0 0 15px rgba(0,170,255,.28);animation:intro-scan 1.85s linear infinite;pointer-events:none}
+@keyframes intro-scan{0%{transform:translateY(0);opacity:0}12%{opacity:.75}88%{opacity:.75}100%{transform:translateY(115vh);opacity:0}}
+@media(max-width:600px){.intro-content{width:min(88vw,380px);gap:8px}.intro-dragon-stage{width:min(84vw,380px);height:min(38vh,280px)}.intro-dragon{width:min(100%,360px)}.intro-terminal{font-size:9px;min-height:58px}.intro-progress-row{font-size:9px}}
 .icon-btn{margin-left:14px;width:36px;height:36px;display:grid;place-items:center;background:#0b130c;border:1px solid #29432b;color:var(--muted);cursor:pointer;transition:.2s}.icon-btn:hover,.icon-btn[aria-pressed="true"]{color:var(--green);border-color:var(--green);box-shadow:0 0 16px #9dff6226}
 .nav{margin-left:auto}.nav-backdrop{position:fixed;inset:66px 0 0;background:rgba(0,0,0,.6);z-index:15}
 .kali-mask-stroke{animation-name:kali-mask-draw;animation-timing-function:cubic-bezier(.22,.61,.36,1);animation-fill-mode:forwards}.kali-code-lane{opacity:0;animation:kali-lane-in .32s ease-out forwards}.kali-outline-anim{stroke-dasharray:1000;stroke-dashoffset:1000;animation:kali-outline-draw .85s .42s cubic-bezier(.25,.6,.35,1) forwards,kali-edge-lock .35s 1.25s ease-out forwards}.kali-aura-anim{opacity:0;animation:kali-aura-in .7s .62s ease-out forwards}
@@ -67,5 +83,5 @@ a.project-row{color:inherit}.mini-grid{display:grid;grid-template-columns:repeat
 .nav-link:focus-visible,.mobile-toggle:focus-visible,.icon-btn:focus-visible{outline:2px solid var(--green);outline-offset:4px}
 @media(max-width:680px){.skill-col{padding:14px}.skill-detail{padding:18px}.section-wrap{width:min(1120px,90%)}.site-header{padding-inline:5%}}
 @media(prefers-reduced-motion:reduce){.project-row,.lab-link,.skill-card,.button-primary{transition:none}}
-@media(prefers-reduced-motion:reduce){.kali-mask-stroke,.kali-code-lane,.kali-outline-anim,.kali-aura-anim{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
+@media(prefers-reduced-motion:reduce){.intro-loader{display:none}.intro-scanline{animation:none!important}.kali-mask-stroke,.kali-code-lane,.kali-outline-anim,.kali-aura-anim{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
 .matrix-wrap{grid-template-columns:22px minmax(0,1fr);max-width:440px}.rmatrix{min-width:0}.rcell{min-width:0;overflow:hidden}.lab-grid>*{min-width:0}

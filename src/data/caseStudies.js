@@ -8,8 +8,8 @@ export const caseStudies = [
     domain: "Governance, Risk & Compliance",
     status: "Local SQLite demo",
     tagline: "Enterprise-style GRC demonstration using fictional company data to connect risk, controls, vendor reviews, audits and remediation.",
-    repo: https://github.com/sejjwal/RISKOPS,
-    live: https://riskops-h9kqwsezkdihd4hcaek8ee.streamlit.app/,
+    repo: "https://github.com/sejjwal/RISKOPS",
+    live: { label: "Live Demo", href: "https://riskops-h9kqwsezkdihd4hcaek8ee.streamlit.app/" },
     cover: "/screenshots/riskops/01_dashboard.png",
     tools: ["Python", "Streamlit", "SQLite", "Pandas", "Plotly", "ReportLab"],
     highlights: [

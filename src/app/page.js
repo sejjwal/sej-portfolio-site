@@ -72,7 +72,7 @@ export default function Home() {
                 <div className="featured-project-actions">
                   <Link className="project-card-case" href={`/projects/${project.slug}`}>Case study <ArrowUpRight size={14} /></Link>
                   {project.repo && <a href={project.repo} target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={14} /></a>}
-                  {project.live && <a href={project.live.href} target="_blank" rel="noreferrer">Live demo <ArrowUpRight size={14} /></a>}
+                  {project.live && <a href={project.live.href} target="_blank" rel="noreferrer">Live Demo <ArrowUpRight size={14} /></a>}
                 </div>
               </div>
             </article>

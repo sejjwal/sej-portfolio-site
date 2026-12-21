@@ -2,7 +2,7 @@ import "./lab.css";
 import "./globals.css";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
-import { BackToTop, RevealEffects } from "../components/Effects";
+import { BackToTop, Loader, RevealEffects } from "../components/Effects";
 import MatrixRain from "../components/MatrixRain";
 
 export const metadata = {
@@ -17,6 +17,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
+        <Loader />
         <MatrixRain />
         <div className="scanlines" />
         <main>
