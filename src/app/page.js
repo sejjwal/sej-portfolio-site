@@ -97,7 +97,7 @@ export default function Home() {
         <div className="cred-grid">
           <div className="cert-cards reveal reveal-stagger">
             {certifications.map((c, i) => (
-              <article className="cert-card" key={c.name}><span className="cert-icon"><Shield size={19} /></span><span className="cert-index">0{i + 1}</span><h3>{c.name}</h3><p>{c.issuer}</p><time>{c.date}</time></article>
+              <article className="cert-card" key={c.name}><span className="cert-icon"><Shield size={19} /></span><span className="cert-index">0{i + 1}</span><h3>{c.name}</h3><p>{c.issuer}</p><time>{c.date}</time>{c.verification && <a className="cert-verify" href={c.verification} target="_blank" rel="noreferrer">Verify certificate <ArrowUpRight size={13} /></a>}</article>
             ))}
           </div>
         </div>
@@ -115,7 +115,7 @@ export default function Home() {
               <a href={profile.github} target="_blank" rel="noreferrer"><Github size={16} /> GitHub <ArrowUpRight size={13} /></a>
             </div>
           </div>
-          <ContactDraftForm email={profile.email} />
+          <ContactDraftForm />
         </div>
       </section>
     </>

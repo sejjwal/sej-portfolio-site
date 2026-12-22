@@ -24,7 +24,8 @@ export default function HeroCopy() {
       <p className="hero-kicker">HELLO, WORLD. I&apos;M</p>
       <h1 className="glitch hero-name" data-text={profile.name.toUpperCase()}>{profile.name.toUpperCase()}</h1>
       <div className="hero-role"><span className="prompt">root@portfolio:~#</span> whoami</div>
-      <h2 className="hero-headline"><span>{text}</span><i>_</i></h2>
+      <h2 className="hero-headline"><span>{profile.title}</span></h2>
+      <p className="hero-focus"><span>focus@portfolio:~#</span> {text}<i>_</i></p>
       <p className="hero-description">{profile.tagline}</p>
       <div className="hero-actions">
         <Link className="button-primary" href="/cyber-lab">Enter ~/cyber-lab <ArrowUpRight size={16} /></Link>

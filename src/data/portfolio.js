@@ -1,16 +1,17 @@
 export const profile = {
   name: "Sejjwal Yadav",
   handle: "sejjwal",
-  roles: ["Entry-Level Cybersecurity Analyst", "Security Operations", "Vulnerability Management"],
+  title: "Entry-Level Cybersecurity Analyst",
+  roles: ["SOC / Blue Team", "Vulnerability Assessment", "GRC Foundations"],
   areasOfInterest: ["GRC Analyst", "SOC / Blue Team Learner", "Risk & Compliance", "Vulnerability Assessment"],
   availability: "On the hunt for security challenges",
-  email: "Sejjwalatri18@gmail.com",
+  email: "sejwalateri18@gmail.com",
   github: "https://github.com/sejjwal",
   linkedin: "https://www.linkedin.com/in/sejjwal-yadav-1230v/",
   resume: "/resume.pdf",
-  tagline: "Practical cybersecurity work in security operations and vulnerability assessment.",
+  tagline: "University labs and practical projects in SOC monitoring, vulnerability assessment and GRC.",
   about:
-    "Information Technology graduate (B.E., June 2026) with the Google Cybersecurity Professional Certificate and practical university training in network reconnaissance, packet analysis, vulnerability assessment and digital forensics. Built a Python SSH log analyzer and Rust file-identification utility, am developing GRC and information security risk-management knowledge, and am seeking an entry-level cybersecurity analyst, information security or GRC role.",
+    "Information Technology graduate (B.E., June 2026) with the Google Cybersecurity Professional Certificate and university lab practice in network reconnaissance, packet analysis, vulnerability assessment and digital forensics. Built RISKOPS, a Python GRC demonstration using fictional data, and a Python SSH log analyzer tested on sample logs; seeking an entry-level cybersecurity analyst, SOC or GRC role.",
   education: { degree: "B.E. in Information Technology", school: "Chandigarh University, Punjab", years: "2022–2026" },
 };
 
@@ -36,12 +37,14 @@ export const skillGroups = [
     { name: "Digital forensics", note: "Practised deleted image recovery and forensic exercises in university labs.", evidence: [{ label: "Cybersecurity Lab Experience", href: "/#lab-experience" }] },
   ] },
   { group: "Programming & data", items: [
-    { name: "Python", note: "Built the SSH Security Log Analyzer.", evidence: [{ label: "Security Log Analyzer", href: "/projects/security-log-analyzer" }] },
+    { name: "Python", note: "Built RISKOPS and the SSH Security Log Analyzer.", evidence: [{ label: "RISKOPS", href: "/projects/riskops" }, { label: "Security Log Analyzer", href: "/projects/security-log-analyzer" }] },
+    { name: "Streamlit", note: "Built the RISKOPS and SSH log analysis interfaces with Streamlit.", evidence: [{ label: "RISKOPS", href: "/projects/riskops" }, { label: "Security Log Analyzer", href: "/projects/security-log-analyzer" }] },
     { name: "Rust", note: "Built MagicID, a file-type identification utility using magic-byte signatures.", evidence: [{ label: "MagicID", href: "/projects/magicid" }] },
     { name: "C++", note: "Programming skill from academic background.", evidence: [] },
     { name: "Java", note: "Programming skill from academic background.", evidence: [] },
     { name: "JavaScript", note: "Programming skill used in this portfolio and its interactive labs.", evidence: [{ label: "Cyber Lab", href: "/cyber-lab" }] },
     { name: "SQL", note: "Data skill from academic background.", evidence: [] },
+    { name: "SQLite", note: "Used for local data storage in the RISKOPS portfolio demonstration.", evidence: [{ label: "RISKOPS", href: "/projects/riskops" }] },
     { name: "MongoDB", note: "Database skill listed in the latest cybersecurity resume.", evidence: [] },
   ] },
   { group: "Operating systems", items: [
@@ -56,10 +59,10 @@ export const skillGroups = [
 ];
 
 export const certifications = [
-  { name: "Google Cybersecurity Professional Certificate", issuer: "Google / Coursera", date: "July 2025" },
-  { name: "Cybersecurity Attack and Defense Fundamentals Specialization", issuer: "EC-Council / Coursera", date: "September 2024" },
-  { name: "NoSQL, Big Data, and Spark Foundations", issuer: "IBM / Coursera", date: "September 2024" },
-  { name: "Java FullStack Developer", issuer: "Board Infinity / Coursera", date: "March 2026" },
+  { name: "Google Cybersecurity Professional Certificate", issuer: "Google / Coursera", date: "July 2025", verification: "https://coursera.org/verify/professional-cert/3QOZIDW4P6PB" },
+  { name: "Cybersecurity Attack and Defense Fundamentals Specialization", issuer: "EC-Council / Coursera", date: "September 2024", verification: "https://coursera.org/verify/specialization/424NY6VUZNQQ" },
+  { name: "NoSQL, Big Data, and Spark Foundations", issuer: "IBM / Coursera", date: "September 2024", verification: "https://coursera.org/verify/specialization/9AW7LXM4URQK" },
+  { name: "Java FullStack Developer", issuer: "Board Infinity / Coursera", date: "March 2026", verification: "https://coursera.org/verify/specialization/M7F6PTN6CHDE" },
   { name: "Blockchain Technology using Ethereum and Polygon", issuer: "Chandigarh University / MetaCrafters · Additional training", date: "June–August 2024" },
   { name: "Foundation of Cloud IoT Edge ML", issuer: "NPTEL / IIT Kanpur · Additional training", date: "April 2025 · Elite, 68%" },
 ];

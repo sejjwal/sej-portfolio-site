@@ -87,7 +87,16 @@ A cybersecurity GRC and risk management project.
 
 - **GitHub:** [github.com/sejjwal](https://github.com/sejjwal)
 - **LinkedIn:** [linkedin.com/in/sejjwal-yadav-1230v](https://www.linkedin.com/in/sejjwal-yadav-1230v/)
-- **Email:** [Sejjwalatri18@gmail.com](mailto:Sejjwalatri18@gmail.com)
+- **Email:** [sejwalateri18@gmail.com](mailto:sejwalateri18@gmail.com)
+
+## Contact form configuration
+
+Add these server-side environment variables in the Vercel project settings:
+
+- `RESEND_API_KEY` — the Resend API key.
+- `CONTACT_FROM_EMAIL` — a sender address on a domain verified in Resend, for example `Portfolio <contact@your-verified-domain.com>`.
+
+Messages are sent to `sejwalateri18@gmail.com`. Keep the variables server-only; do not prefix them with `NEXT_PUBLIC_`. The contact endpoint uses a hidden honeypot and a per-instance rate limit.
 
 ---
 
